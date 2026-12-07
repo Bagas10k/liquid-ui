@@ -1,0 +1,36 @@
+:root{--lg-light-solid:#f1f4f8;--lg-dark-solid:#20252d;--lg-light-text:#131b27;--lg-dark-text:#f7f8fa;--lg-light-tint:rgba(245,248,253,.68);--lg-dark-tint:rgba(24,30,40,.76);--lg-fallback-blur:16px;--lg-shadow:0 8px 26px rgba(15,23,42,.16);--lg-motion:180ms}
+.lg-surface{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--lg-radius,28px);color:var(--lg-light-text);box-shadow:var(--lg-shadow);background:var(--lg-light-solid);border:0}
+.lg-surface[data-lg-theme=dark]{color:var(--lg-dark-text);background:var(--lg-dark-solid)}
+.lg-surface[data-lg-tier=C]{background:var(--lg-light-tint);backdrop-filter:blur(var(--lg-fallback-blur))}
+.lg-surface[data-lg-tier=C][data-lg-theme=dark]{background:var(--lg-dark-tint)}
+.lg-surface[data-lg-tier=B]{background:transparent;backdrop-filter:none}
+.lg-optics{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:none}
+.lg-surface[data-lg-tier=B]>.lg-optics{display:block}
+.lg-surface[data-lg-tier=C]::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 1px 1px rgba(255,255,255,.48),inset 0 -1px 1px rgba(255,255,255,.13)}
+.lg-label{display:inline-block;padding:.3em .55em;border-radius:12px;background:var(--lg-light-solid);color:var(--lg-light-text)}
+[data-lg-theme=dark] .lg-label{background:var(--lg-dark-solid);color:var(--lg-dark-text)}
+.lg-control{min-width:44px;min-height:44px;padding:12px 20px;font:inherit;cursor:pointer;transition:transform var(--lg-motion) cubic-bezier(.2,.8,.2,1)}
+.lg-control:active:not(:disabled){transform:scale(.98)}
+.lg-control:focus-visible{outline:3px solid #3779dc;outline-offset:3px}
+.lg-control:disabled{opacity:.6;cursor:default}
+@media(prefers-reduced-motion:reduce){.lg-control{transition:none}.lg-control:active:not(:disabled){transform:none}}
+@media(forced-colors:active){.lg-surface{forced-color-adjust:auto;background:Canvas!important;color:CanvasText!important;border:1px solid ButtonText;box-shadow:none}.lg-optics{display:none!important}}
+
+.lg-surface[data-lg-foreground=light]{color:var(--lg-dark-text)}
+.lg-surface[data-lg-foreground=dark]{color:var(--lg-light-text)}
+/* Opt-in semantic foreground: keep solid backing for estimated insufficient contrast. */
+.lg-surface[data-lg-backing=true] .lg-adaptive-label{background:var(--lg-light-solid);color:var(--lg-light-text);border-radius:12px;padding:.25em .5em}
+.lg-surface[data-lg-backing=true][data-lg-foreground=light] .lg-adaptive-label{background:var(--lg-dark-solid);color:var(--lg-dark-text)}
+
+/* Place scroller below z-index 1, pinned controls above it (e.g. z-index 2). */
+.lg-scroll-edge{position:absolute;z-index:1;pointer-events:none;overflow:hidden;}
+.lg-scroll-edge>div{position:absolute;inset:0;pointer-events:none;}
+.lg-scroll-edge[hidden],.lg-scroll-edge>div[hidden]{display:none!important;}
+
+/* Color coat paints above the optical canvas and below foreground content. */
+.lg-color-coat{position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit}
+.lg-colored>.lg-optics{z-index:-2}
+.lg-colored{color:var(--lg-colored-foreground)!important}
+.lg-colored[data-lg-color-backing=true]>.lg-color-label{color:inherit;position:relative;isolation:isolate}
+.lg-colored[data-lg-color-backing=true]>.lg-color-label::before{content:'';position:absolute;inset:-.2em -.4em;z-index:-1;border-radius:.55em;background:var(--lg-colored-backing,#fff)}
+@media(forced-colors:active){.lg-colored{color:ButtonText!important}.lg-color-coat,.lg-color-label::before{display:none!important}}

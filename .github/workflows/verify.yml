@@ -1,0 +1,19 @@
+name: Liquid UI core verification
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci && npm test && npm run build
+      - run: pip install playwright pillow && python -m playwright install --with-deps chromium
+      - run: python bin/standalone.py
+      - run: CHROMIUM="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" python tests/browser.py
+      - run: |
+          export CHROMIUM="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          cd legacy/kit
+          python build-style-studio.py
+          python web/tests/style-browser.py

@@ -1,0 +1,6 @@
+/* Add only for procedural recipes; existing glass.css remains authoritative. */
+.lg-procedural{position:relative;isolation:isolate;overflow:hidden;background:var(--lg-style-fallback,#18283c)}
+.lg-procedural-layer{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
+.lg-procedural-layer[hidden]{display:none!important}
+.lg-procedural-label{position:relative;display:inline-block;padding:.25em .5em;border-radius:.5em;background:var(--lg-style-label-background,#111827);color:var(--lg-style-label-foreground,#fff)}
+@media(forced-colors:active){.lg-procedural{background:Canvas;color:CanvasText}.lg-procedural-layer{display:none!important}.lg-procedural-label{background:Canvas;color:CanvasText}}

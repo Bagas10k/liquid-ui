@@ -1,0 +1,2 @@
+Backend: canvas2d
+PASS: spectral on/off, film thickness, dark scene, directional pixels, refraction, geometry morph, SDF bridge alpha, source update, opaque fallback, reduced motion; no JS errors

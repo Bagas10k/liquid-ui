@@ -1,0 +1,576 @@
+[
+  {
+    "id": "crystal-clear",
+    "name": "Crystal Clear",
+    "description": "Kaca jernih, detail latar dan kilauan halus.",
+    "use": "Floating control, bubble",
+    "family": "glass",
+    "variant": "clear",
+    "tokens": {
+      "blur": 1.8,
+      "edgeClarity": 0.25,
+      "iridescence": 0.18,
+      "refraction": 15
+    },
+    "motion": {
+      "preset": "expand",
+      "duration": 460,
+      "bounce": 0.12
+    }
+  },
+  {
+    "id": "prismatic-lens",
+    "name": "Prismatic Lens",
+    "description": "Refraksi tepi dan pemisahan RGB lebih terlihat.",
+    "use": "Accent kecil, demonstrasi optik",
+    "family": "glass",
+    "variant": "clear",
+    "tokens": {
+      "blur": 0,
+      "refraction": 27,
+      "edge": 28,
+      "dispersion": 0.065,
+      "iridescence": 0.34,
+      "highlight": 0.48,
+      "ior": 1.55
+    },
+    "motion": {
+      "preset": "expand",
+      "duration": 460,
+      "bounce": 0.12
+    }
+  },
+  {
+    "id": "silk-frost",
+    "name": "Silk Frost",
+    "description": "Gaussian blur halus, kontras lebih tenang.",
+    "use": "Dialog, panel",
+    "family": "glass",
+    "variant": "regular",
+    "tokens": {
+      "blur": 22,
+      "tint": 0.3,
+      "edgeClarity": 0.08,
+      "iridescence": 0.06,
+      "filmRoughness": 45
+    },
+    "motion": {
+      "preset": "expand",
+      "duration": 460,
+      "bounce": 0.12
+    }
+  },
+  {
+    "id": "quiet-toolbar",
+    "name": "Quiet Toolbar",
+    "description": "Material regular, kilau minimal.",
+    "use": "Toolbar, navigasi",
+    "family": "glass",
+    "variant": "regular",
+    "tokens": {
+      "blur": 8,
+      "refraction": 8,
+      "tint": 0.28,
+      "highlight": 0.24,
+      "iridescence": 0.07
+    },
+    "motion": {
+      "preset": "expand",
+      "duration": 460,
+      "bounce": 0.12
+    }
+  },
+  {
+    "id": "obsidian-morph",
+    "name": "Obsidian Morph",
+    "description": "Hitam, kecerahan naik saat bentuk menciut.",
+    "use": "Quick capture, tombol sekunder",
+    "family": "glass",
+    "variant": "clear",
+    "tokens": {
+      "highlight": 0.58,
+      "lightAngle": -306,
+      "ior": 1.39
+    },
+    "style": "obsidian",
+    "material": {
+      "color": "#20242c",
+      "compressionLight": 0.08,
+      "gradient": 0.055
+    },
+    "motion": {
+      "preset": "expand",
+      "duration": 460,
+      "bounce": 0.12
+    }
+  },
+  {
+    "id": "sapphire-action",
+    "name": "Sapphire Action",
+    "description": "Aksen biru pekat dengan rim optik.",
+    "use": "Primary action",
+    "family": "glass",
+    "variant": "clear",
+    "tokens": {
+      "highlight": 0.48,
+      "iridescence": 0.15
+    },
+    "style": "prominent",
+    "material": {
+      "color": "#1951fc",
+      "opacity": 0.88,
+      "gradient": 0.06
+    },
+    "motion": {
+      "preset": "expand",
+      "duration": 460,
+      "bounce": 0.12
+    }
+  },
+  {
+    "id": "emerald-tint",
+    "name": "Emerald Tint",
+    "description": "Hijau transparan, pantulan lembut.",
+    "use": "Status atau tindakan positif",
+    "family": "glass",
+    "variant": "clear",
+    "tokens": {
+      "iridescence": 0.12
+    },
+    "style": "tinted",
+    "material": {
+      "color": "#258e79",
+      "opacity": 0.55
+    },
+    "motion": {
+      "preset": "expand",
+      "duration": 460,
+      "bounce": 0.12
+    }
+  },
+  {
+    "id": "rose-tint",
+    "name": "Rose Tint",
+    "description": "Warna rose dengan kilau terkendali.",
+    "use": "Aksen, bukan satu-satunya sinyal status",
+    "family": "glass",
+    "variant": "clear",
+    "tokens": {
+      "iridescence": 0.1
+    },
+    "style": "tinted",
+    "material": {
+      "color": "#c94c74",
+      "opacity": 0.62
+    },
+    "motion": {
+      "preset": "expand",
+      "duration": 460,
+      "bounce": 0.12
+    }
+  },
+  {
+    "id": "midnight-sapphire",
+    "name": "Midnight Sapphire",
+    "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+    "use": "Tombol premium tema gelap",
+    "family": "volume",
+    "volume": {
+      "color": "#03195b",
+      "depth": 0.83,
+      "scatter": 0.32,
+      "highlight": 0.62,
+      "bloom": 0.22,
+      "angle": -125,
+      "radius": 0.5,
+      "grain": 0.012
+    },
+    "motion": {
+      "preset": "press",
+      "duration": 320,
+      "bounce": 0.09
+    }
+  },
+  {
+    "id": "royal-cobalt",
+    "name": "Royal Cobalt",
+    "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+    "use": "CTA dengan kontras kuat",
+    "family": "volume",
+    "volume": {
+      "color": "#0b2cb1",
+      "depth": 0.78,
+      "scatter": 0.32,
+      "highlight": 0.62,
+      "bloom": 0.22,
+      "angle": -125,
+      "radius": 0.5,
+      "grain": 0.012
+    },
+    "motion": {
+      "preset": "press",
+      "duration": 320,
+      "bounce": 0.09
+    }
+  },
+  {
+    "id": "electric-blue",
+    "name": "Electric Blue",
+    "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+    "use": "Primary action berwarna",
+    "family": "volume",
+    "volume": {
+      "color": "#1951fc",
+      "depth": 0.72,
+      "scatter": 0.32,
+      "highlight": 0.62,
+      "bloom": 0.22,
+      "angle": -125,
+      "radius": 0.5,
+      "grain": 0.012
+    },
+    "motion": {
+      "preset": "press",
+      "duration": 320,
+      "bounce": 0.09
+    }
+  },
+  {
+    "id": "azure-glow",
+    "name": "Azure Glow",
+    "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+    "use": "Tombol, pill, badge dekoratif",
+    "family": "volume",
+    "volume": {
+      "color": "#3781fc",
+      "depth": 0.64,
+      "scatter": 0.32,
+      "highlight": 0.62,
+      "bloom": 0.22,
+      "angle": -125,
+      "radius": 0.5,
+      "grain": 0.012
+    },
+    "motion": {
+      "preset": "press",
+      "duration": 320,
+      "bounce": 0.09
+    }
+  },
+  {
+    "id": "glacier-cyan",
+    "name": "Glacier Cyan",
+    "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+    "use": "Aksen lembut",
+    "family": "volume",
+    "volume": {
+      "color": "#8cd5fc",
+      "depth": 0.48,
+      "scatter": 0.32,
+      "highlight": 0.62,
+      "bloom": 0.22,
+      "angle": -125,
+      "radius": 0.5,
+      "grain": 0.012
+    },
+    "motion": {
+      "preset": "press",
+      "duration": 320,
+      "bounce": 0.09
+    }
+  },
+  {
+    "id": "pearl-ice",
+    "name": "Pearl Ice",
+    "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+    "use": "Material terang dan lembut",
+    "family": "volume",
+    "volume": {
+      "color": "#cbe9fd",
+      "depth": 0.34,
+      "scatter": 0.32,
+      "highlight": 0.62,
+      "bloom": 0.22,
+      "angle": -125,
+      "radius": 0.5,
+      "grain": 0.012
+    },
+    "motion": {
+      "preset": "press",
+      "duration": 320,
+      "bounce": 0.09
+    }
+  },
+  {
+    "id": "peach-mesh",
+    "name": "Peach Mesh",
+    "description": "Pertemuan titik warna peach, lavender dan biru.",
+    "use": "Hero, onboarding",
+    "family": "gradient",
+    "gradient": {
+      "kind": "mesh",
+      "colors": [
+        "#eed9d4",
+        "#ed8d91",
+        "#b3c7ed",
+        "#f7e7ce"
+      ],
+      "spread": 0.32,
+      "warp": 0.35,
+      "angle": -35,
+      "grain": 0.015,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "nocturnal-aurora",
+    "name": "Nocturnal Aurora",
+    "description": "Pita cahaya dingin di ruang gelap.",
+    "use": "Hero, AI workspace",
+    "family": "gradient",
+    "gradient": {
+      "kind": "aurora",
+      "colors": [
+        "#080d24",
+        "#2347b5",
+        "#8458e4",
+        "#57d5b8"
+      ],
+      "spread": 0.2,
+      "warp": 0.5,
+      "angle": -35,
+      "grain": 0.015,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "prism-beam",
+    "name": "Prism Beam",
+    "description": "Spektrum cahaya terkonsentrasi mengikuti lengkung.",
+    "use": "Splash, branding",
+    "family": "gradient",
+    "gradient": {
+      "kind": "prism",
+      "colors": [
+        "#090b16",
+        "#eb5539",
+        "#ffde83",
+        "#82e5ff",
+        "#2949da",
+        "#ab51f2"
+      ],
+      "spread": 0.16,
+      "warp": 0.5,
+      "angle": -35,
+      "grain": 0.015,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "fluid-pop",
+    "name": "Fluid Pop",
+    "description": "Medan warna organik yang mengalir.",
+    "use": "Branding, creative tools",
+    "family": "gradient",
+    "gradient": {
+      "kind": "fluid",
+      "colors": [
+        "#222e75",
+        "#ed7769",
+        "#ebc65b",
+        "#755eea"
+      ],
+      "spread": 0.28,
+      "warp": 0.85,
+      "angle": -35,
+      "grain": 0.015,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "atmospheric-fog",
+    "name": "Atmospheric Fog",
+    "description": "Kabut biru pucat dan horizon lembut.",
+    "use": "Login, halaman tenang",
+    "family": "gradient",
+    "gradient": {
+      "kind": "atmosphere",
+      "colors": [
+        "#f2f6fa",
+        "#8aaccd",
+        "#c3d9f2",
+        "#f9e3d8"
+      ],
+      "spread": 0.46,
+      "warp": 0.15,
+      "angle": -35,
+      "grain": 0.015,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "grain-editorial",
+    "name": "Grain Editorial",
+    "description": "Medan warna hangat dengan grain yang stabil.",
+    "use": "Poster, editorial",
+    "family": "gradient",
+    "gradient": {
+      "kind": "mesh",
+      "colors": [
+        "#181531",
+        "#bd3763",
+        "#ea934d",
+        "#6854c5"
+      ],
+      "spread": 0.28,
+      "warp": 0.35,
+      "angle": -35,
+      "grain": 0.07,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "sculptural-silk",
+    "name": "Sculptural Silk",
+    "description": "Lipatan cahaya menyerupai permukaan tiga dimensi.",
+    "use": "Branding, hero",
+    "family": "gradient",
+    "gradient": {
+      "kind": "sculptural",
+      "colors": [
+        "#e6edf6",
+        "#7098c8",
+        "#182e6c",
+        "#faf5f0"
+      ],
+      "spread": 0.32,
+      "warp": 0.5,
+      "angle": -35,
+      "grain": 0.015,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "solar-halo",
+    "name": "Solar Halo",
+    "description": "Cincin cahaya hangat dengan inti gelap.",
+    "use": "AI indicator, splash",
+    "family": "gradient",
+    "gradient": {
+      "kind": "halo",
+      "colors": [
+        "#090a17",
+        "#ed4f37",
+        "#ffb453",
+        "#ffdacf"
+      ],
+      "spread": 0.14,
+      "warp": 0.2,
+      "angle": -35,
+      "grain": 0.015,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "polar-bloom",
+    "name": "Polar Bloom",
+    "description": "Pendar warna dingin dari dua sumber cahaya.",
+    "use": "Hero, ambient background",
+    "family": "gradient",
+    "gradient": {
+      "kind": "mesh",
+      "colors": [
+        "#0c1a37",
+        "#325de8",
+        "#49d6d4",
+        "#b5a9f9"
+      ],
+      "spread": 0.44,
+      "warp": 0.4,
+      "angle": -35,
+      "grain": 0.015,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  },
+  {
+    "id": "neutral-workspace",
+    "name": "Neutral Workspace",
+    "description": "Gradasi hampir netral untuk UI padat.",
+    "use": "ERP, dashboard, panel",
+    "family": "gradient",
+    "gradient": {
+      "kind": "atmosphere",
+      "colors": [
+        "#f5f7f9",
+        "#cbd8df",
+        "#e3ebef",
+        "#e9e4de"
+      ],
+      "spread": 0.55,
+      "warp": 0,
+      "angle": -35,
+      "grain": 0.006,
+      "seed": 27,
+      "phase": 0
+    },
+    "motion": {
+      "preset": "none",
+      "duration": 0,
+      "bounce": 0
+    }
+  }
+]

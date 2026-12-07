@@ -1,0 +1,27 @@
+{
+  "id": "atmospheric-fog",
+  "name": "Atmospheric Fog",
+  "description": "Kabut biru pucat dan horizon lembut.",
+  "use": "Login, halaman tenang",
+  "family": "gradient",
+  "gradient": {
+    "kind": "atmosphere",
+    "colors": [
+      "#f2f6fa",
+      "#8aaccd",
+      "#c3d9f2",
+      "#f9e3d8"
+    ],
+    "spread": 0.46,
+    "warp": 0.15,
+    "angle": -35,
+    "grain": 0.015,
+    "seed": 27,
+    "phase": 0
+  },
+  "motion": {
+    "preset": "none",
+    "duration": 0,
+    "bounce": 0
+  }
+}

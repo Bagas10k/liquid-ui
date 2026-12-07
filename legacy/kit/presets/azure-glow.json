@@ -1,0 +1,22 @@
+{
+  "id": "azure-glow",
+  "name": "Azure Glow",
+  "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+  "use": "Tombol, pill, badge dekoratif",
+  "family": "volume",
+  "volume": {
+    "color": "#3781fc",
+    "depth": 0.64,
+    "scatter": 0.32,
+    "highlight": 0.62,
+    "bloom": 0.22,
+    "angle": -125,
+    "radius": 0.5,
+    "grain": 0.012
+  },
+  "motion": {
+    "preset": "press",
+    "duration": 320,
+    "bounce": 0.09
+  }
+}

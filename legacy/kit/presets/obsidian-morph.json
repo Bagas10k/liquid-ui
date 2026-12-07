@@ -1,0 +1,24 @@
+{
+  "id": "obsidian-morph",
+  "name": "Obsidian Morph",
+  "description": "Hitam, kecerahan naik saat bentuk menciut.",
+  "use": "Quick capture, tombol sekunder",
+  "family": "glass",
+  "variant": "clear",
+  "tokens": {
+    "highlight": 0.58,
+    "lightAngle": -306,
+    "ior": 1.39
+  },
+  "style": "obsidian",
+  "material": {
+    "color": "#20242c",
+    "compressionLight": 0.08,
+    "gradient": 0.055
+  },
+  "motion": {
+    "preset": "expand",
+    "duration": 460,
+    "bounce": 0.12
+  }
+}

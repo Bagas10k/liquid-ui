@@ -1,0 +1,21 @@
+{
+  "id": "rose-tint",
+  "name": "Rose Tint",
+  "description": "Warna rose dengan kilau terkendali.",
+  "use": "Aksen, bukan satu-satunya sinyal status",
+  "family": "glass",
+  "variant": "clear",
+  "tokens": {
+    "iridescence": 0.1
+  },
+  "style": "tinted",
+  "material": {
+    "color": "#c94c74",
+    "opacity": 0.62
+  },
+  "motion": {
+    "preset": "expand",
+    "duration": 460,
+    "bounce": 0.12
+  }
+}

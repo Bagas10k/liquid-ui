@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {blurSigma} from '../src/blur.js';
+import {filmSpectrum} from '../src/film.js';
+import {resolveTokens} from '../src/tokens.js';
+import {opticalField,lightVector} from '../src/optics.js';
+test('blur calibration matches original kernel variance',()=>{assert.equal(blurSigma(0),0);assert.ok(Math.abs(blurSigma(10)**2-48)<1e-8);});
+test('film roughness dampens spectral interference',()=>{const d=700,sharp=filmSpectrum(d,0,1.38,.8,1),rough=filmSpectrum(d,100,1.38,.8,1);assert.ok(rough.reduce((a,v)=>a+Math.abs(v-.5),0)<sharp.reduce((a,v)=>a+Math.abs(v-.5),0));});
+test('film saturation zero is achromatic and preserves weighted luminance',()=>{const a=filmSpectrum(840,18,1.38,.9,1),b=filmSpectrum(840,18,1.38,.9,0);assert.equal(b[0],b[1]);assert.equal(b[1],b[2]);assert.ok(Math.abs(b[0]-(a[0]*.2126+a[1]*.7152+a[2]*.0722))<1e-10);});
+test('new controls bounded without affecting old lens and directional highlight',()=>{const a=resolveTokens('clear'),b=resolveTokens('clear',{filmRoughness:500,filmSaturation:-1,edgeClarity:2,blur:100});assert.equal(b.filmRoughness,100);assert.equal(b.filmSaturation,0);assert.equal(b.edgeClarity,1);assert.equal(b.blur,48);assert.deepEqual(opticalField(-1,1,0,a,lightVector(55,35)),opticalField(-1,1,0,b,lightVector(55,35)));});

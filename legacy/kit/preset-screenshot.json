@@ -1,0 +1,5 @@
+{
+  "variant": "clear",
+  "theme": "light",
+  "tokens": {"lightAngle":-306,"lightElevation":35,"refraction":15,"curvature":1.65,"ior":1.39,"highlight":0.58,"fresnel":0.58,"dispersion":0.015,"blur":1.8,"tint":0.12,"shininess":24,"environment":0.16,"iridescence":0.26,"filmThickness":320,"filmVariation":110,"filmIor":1.38,"spectralWidth":5,"scattering":0.08,"edgeClarity":0.15,"filmRoughness":18,"filmSaturation":0.85}
+}

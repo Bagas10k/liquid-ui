@@ -1,0 +1,23 @@
+{
+  "id": "sapphire-action",
+  "name": "Sapphire Action",
+  "description": "Aksen biru pekat dengan rim optik.",
+  "use": "Primary action",
+  "family": "glass",
+  "variant": "clear",
+  "tokens": {
+    "highlight": 0.48,
+    "iridescence": 0.15
+  },
+  "style": "prominent",
+  "material": {
+    "color": "#1951fc",
+    "opacity": 0.88,
+    "gradient": 0.06
+  },
+  "motion": {
+    "preset": "expand",
+    "duration": 460,
+    "bounce": 0.12
+  }
+}

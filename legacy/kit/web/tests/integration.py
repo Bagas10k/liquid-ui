@@ -1,0 +1,21 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json, os
+root=Path(__file__).resolve().parents[2]
+html=(root/'demo.html').read_text().replace('window.lab={handle,m,gm,','window.lib=mod_index;window.lab={handle,m,gm,')
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.getenv('CHROMIUM','/usr/bin/chromium'),args=['--no-sandbox','--use-gl=angle','--use-angle=swiftshader-webgl','--enable-unsafe-swiftshader'])
+ page=b.new_page(viewport={'width':900,'height':1000},device_scale_factor=1);errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ page.set_content(html);page.wait_for_function('window.lib && lab.handle.tier === "B"')
+ report=page.evaluate('''async()=>{
+ const {createBackdropProvider,attachGlass}=lib; const sleep=ms=>new Promise(r=>setTimeout(r,ms));const wait=async(fn)=>{for(let i=0;i<120;i++){if(fn())return;await sleep(25);}throw Error('Timeout');};
+ const host=document.createElement('div');host.style='position:fixed;top:20px;left:20px;width:240px;height:160px;';document.body.append(host);const src=document.createElement('div');src.style='position:absolute;inset:0;background:red';host.append(src);const target=document.createElement('button');target.style='position:absolute;left:30px;top:30px;width:110px;height:60px';target.textContent='Test';host.append(target);
+ let captures=0,fail=false;const provider=createBackdropProvider(src,{minInterval:20,capture:async(el)=>{captures++;await sleep(25);if(fail)throw Error('test failure');const c=document.createElement('canvas');c.width=240;c.height=160;const ctx=c.getContext('2d');ctx.fillStyle=getComputedStyle(el).backgroundColor;ctx.fillRect(0,0,240,160);return c;}});
+ const glass=attachGlass(target,{source:provider,backendPreference:'canvas2d',adaptiveContrast:true,quality:'low'});await wait(()=>glass.tier==='B');const px=()=>target.querySelector('canvas').toDataURL();const first=px();src.style.background='blue';await wait(()=>provider.getFrame()?.version>=2&&glass.tier==='B'&&px()!==first);const second=px();fail=true;provider.invalidate();await wait(()=>glass.tier!=='B');await sleep(100);if(provider.getFrame()!==null)throw Error('Stale capture');fail=false;src.style.background='green';await wait(()=>glass.tier==='B'&&px()!==second);provider.destroy();await wait(()=>glass.tier!=='B');glass.destroy();if(target.querySelector('canvas'))throw Error('Cleanup');host.remove();
+ const samples=[];for(let i=0;i<40;i++){const t=performance.now();lab.handle.render();samples.push(performance.now()-t);}samples.sort((a,b)=>a-b);
+ const support=!!document.createElement('canvas').getContext('webgl');let gpu='UNAVAILABLE';if(support){const t=document.createElement('button');t.style='position:absolute;top:10px;left:10px;width:80px;height:48px';lab.back.parentElement.append(t);const g=attachGlass(t,{source:lab.back,backendPreference:'webgl'});if(g.backend!=='webgl')throw Error('Forced GPU renderer failed');g.render();const a=t.querySelector('canvas').toDataURL();g.update({tokens:{lightAngle:55,iridescence:.6}});g.render();if(a===t.querySelector('canvas').toDataURL())throw Error('GPU optical pixels unchanged');g.destroy();t.remove();const cg=document.createElement('canvas');cg.style='position:absolute;top:20px;left:20px;width:200px;height:100px';lab.back.parentElement.append(cg);const gg=lib.createGlassGroup(cg,{source:lab.back,backendPreference:'webgl',quality:'low',merge:28});const shape=x=>({x,y:50,width:80,height:60,radius:30});gg.setShapes([shape(45),shape(155)]);if(gg.backend!=='webgl')throw Error('Group GPU unavailable');const alpha=()=>cg.getContext('2d').getImageData(Math.floor(cg.width/2),Math.floor(cg.height/2),1,1).data[3];if(alpha()>10)throw Error('GPU split alpha');gg.setShapes([shape(65),shape(135)]);if(alpha()<200)throw Error('GPU union alpha');gg.destroy();cg.remove();gpu='PASS';}
+ return {captures,provider:'PASS',cleanup:'PASS',gpu,backend:lab.handle.backend,drawMedianMs:samples[20],drawP95Ms:samples[37],metrics:lab.handle.metrics,groupBackend:lab.groupHandle.backend};
+ }''')
+ assert not errors,errors
+ if os.getenv("REQUIRE_WEBGL")=="1": assert report["gpu"]=="PASS", "WebGL required but unavailable"
+ print(json.dumps(report,indent=2));(root/'benchmark.json').write_text(json.dumps(report,indent=2));b.close()

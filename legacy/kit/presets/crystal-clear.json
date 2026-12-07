@@ -1,0 +1,19 @@
+{
+  "id": "crystal-clear",
+  "name": "Crystal Clear",
+  "description": "Kaca jernih, detail latar dan kilauan halus.",
+  "use": "Floating control, bubble",
+  "family": "glass",
+  "variant": "clear",
+  "tokens": {
+    "blur": 1.8,
+    "edgeClarity": 0.25,
+    "iridescence": 0.18,
+    "refraction": 15
+  },
+  "motion": {
+    "preset": "expand",
+    "duration": 460,
+    "bounce": 0.12
+  }
+}

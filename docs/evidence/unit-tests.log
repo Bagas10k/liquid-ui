@@ -1,0 +1,370 @@
+
+> @local/liquid-ui@0.5.0 test
+> node --test tests/*.test.js && npm --prefix legacy/kit/web test
+
+TAP version 13
+# Subtest: scope precedence and provenance
+ok 1 - scope precedence and provenance
+  ---
+  duration_ms: 1.633584
+  type: 'test'
+  ...
+# Subtest: theme preserves instance overrides
+ok 2 - theme preserves instance overrides
+  ---
+  duration_ms: 0.33288
+  type: 'test'
+  ...
+# Subtest: undo redo reset and snapshot isolation
+ok 3 - undo redo reset and snapshot isolation
+  ---
+  duration_ms: 0.375344
+  type: 'test'
+  ...
+# Subtest: json roundtrip and valid optical ranges
+ok 4 - json roundtrip and valid optical ranges
+  ---
+  duration_ms: 0.746922
+  type: 'test'
+  ...
+# Subtest: invalid input rejected atomically
+ok 5 - invalid input rejected atomically
+  ---
+  duration_ms: 0.415645
+  type: 'test'
+  ...
+# Subtest: unknown schema and unknown config properties rejected
+ok 6 - unknown schema and unknown config properties rejected
+  ---
+  duration_ms: 0.863998
+  type: 'test'
+  ...
+# Subtest: unsubscribe and undo listener
+ok 7 - unsubscribe and undo listener
+  ---
+  duration_ms: 0.216175
+  type: 'test'
+  ...
+# Subtest: shared scheduler coalesces and measures before writes
+ok 8 - shared scheduler coalesces and measures before writes
+  ---
+  duration_ms: 1.183298
+  type: 'test'
+  ...
+# Subtest: utility allowlist, responsive, dedupe and no injected classes
+ok 9 - utility allowlist, responsive, dedupe and no injected classes
+  ---
+  duration_ms: 0.556386
+  type: 'test'
+  ...
+# Subtest: implemented catalog is unique and subset of planned
+ok 10 - implemented catalog is unique and subset of planned
+  ---
+  duration_ms: 1.360634
+  type: 'test'
+  ...
+# Subtest: production build excludes studio, CSS utility extraction, legacy optional
+ok 11 - production build excludes studio, CSS utility extraction, legacy optional
+  ---
+  duration_ms: 48.19711
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 117.160546
+
+> @local/liquid-glass@0.4.5 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: blur calibration matches original kernel variance
+ok 1 - blur calibration matches original kernel variance
+  ---
+  duration_ms: 0.989747
+  type: 'test'
+  ...
+# Subtest: film roughness dampens spectral interference
+ok 2 - film roughness dampens spectral interference
+  ---
+  duration_ms: 0.347773
+  type: 'test'
+  ...
+# Subtest: film saturation zero is achromatic and preserves weighted luminance
+ok 3 - film saturation zero is achromatic and preserves weighted luminance
+  ---
+  duration_ms: 0.24645
+  type: 'test'
+  ...
+# Subtest: new controls bounded without affecting old lens and directional highlight
+ok 4 - new controls bounded without affecting old lens and directional highlight
+  ---
+  duration_ms: 1.307504
+  type: 'test'
+  ...
+# Subtest: OKLab roundtrip and gamut safety
+ok 5 - OKLab roundtrip and gamut safety
+  ---
+  duration_ms: 1.638121
+  type: 'test'
+  ...
+# Subtest: obsidian gets brighter when contracting
+ok 6 - obsidian gets brighter when contracting
+  ---
+  duration_ms: 0.771108
+  type: 'test'
+  ...
+# Subtest: white material does not get unnecessary compression lift
+ok 7 - white material does not get unnecessary compression lift
+  ---
+  duration_ms: 0.429335
+  type: 'test'
+  ...
+# Subtest: compression is scale independent and clamped
+ok 8 - compression is scale independent and clamped
+  ---
+  duration_ms: 0.42607
+  type: 'test'
+  ...
+# Subtest: adaptive blur bounded and decreases smoothly on shrink
+ok 9 - adaptive blur bounded and decreases smoothly on shrink
+  ---
+  duration_ms: 3.386888
+  type: 'test'
+  ...
+# Subtest: contrast bounds and opaque fallback
+ok 10 - contrast bounds and opaque fallback
+  ---
+  duration_ms: 0.296825
+  type: 'test'
+  ...
+# Subtest: directional gradient rotates on shortest angular path
+ok 11 - directional gradient rotates on shortest angular path
+  ---
+  duration_ms: 0.285168
+  type: 'test'
+  ...
+# Subtest: all presets valid, bad inputs rejected
+ok 12 - all presets valid, bad inputs rejected
+  ---
+  duration_ms: 1.041084
+  type: 'test'
+  ...
+# Subtest: exact spring frame-rate independence under/critical/overdamped
+ok 13 - exact spring frame-rate independence under/critical/overdamped
+  ---
+  duration_ms: 1.999514
+  type: 'test'
+  ...
+# Subtest: spring retarget preserves initial value and velocity
+ok 14 - spring retarget preserves initial value and velocity
+  ---
+  duration_ms: 0.293461
+  type: 'test'
+  ...
+# Subtest: timeline reaches every keyframe exactly and remains finite
+ok 15 - timeline reaches every keyframe exactly and remains finite
+  ---
+  duration_ms: 19.695299
+  type: 'test'
+  ...
+# Subtest: cubic/spring endpoint velocity continuity
+ok 16 - cubic/spring endpoint velocity continuity
+  ---
+  duration_ms: 0.251758
+  type: 'test'
+  ...
+# Subtest: linear and hold
+ok 17 - linear and hold
+  ---
+  duration_ms: 0.124787
+  type: 'test'
+  ...
+# Subtest: invalid times and values rejected
+ok 18 - invalid times and values rejected
+  ---
+  duration_ms: 0.349415
+  type: 'test'
+  ...
+# Subtest: legal geometry clamps spring overshoot
+ok 19 - legal geometry clamps spring overshoot
+  ---
+  duration_ms: 0.799651
+  type: 'test'
+  ...
+# Subtest: player scrub/reverse/pause and reduced motion
+ok 20 - player scrub/reverse/pause and reduced motion
+  ---
+  duration_ms: 0.389765
+  type: 'test'
+  ...
+# Subtest: spring duration/bounce validation and damping
+ok 21 - spring duration/bounce validation and damping
+  ---
+  duration_ms: 0.299721
+  type: 'test'
+  ...
+# Subtest: lens center stays fixed, edge bends, zero refraction disables displacement
+ok 22 - lens center stays fixed, edge bends, zero refraction disables displacement
+  ---
+  duration_ms: 1.136327
+  type: 'test'
+  ...
+# Subtest: opposed light changes rim direction, IOR 1 removes bend
+ok 23 - opposed light changes rim direction, IOR 1 removes bend
+  ---
+  duration_ms: 0.327952
+  type: 'test'
+  ...
+# Subtest: smooth union bridges near shapes but not distant ones
+ok 24 - smooth union bridges near shapes but not distant ones
+  ---
+  duration_ms: 0.348774
+  type: 'test'
+  ...
+# Subtest: spring settles, preserves velocity when retargeted
+ok 25 - spring settles, preserves velocity when retargeted
+  ---
+  duration_ms: 0.556707
+  type: 'test'
+  ...
+# Subtest: reduced motion snaps and rejects invalid input
+ok 26 - reduced motion snaps and rejects invalid input
+  ---
+  duration_ms: 0.43886
+  type: 'test'
+  ...
+# Subtest: adaptive quality reduces budget under sustained load, recovers slowly
+ok 27 - adaptive quality reduces budget under sustained load, recovers slowly
+  ---
+  duration_ms: 0.830107
+  type: 'test'
+  ...
+# Subtest: quality fixed and separate backend budgets
+ok 28 - quality fixed and separate backend budgets
+  ---
+  duration_ms: 0.272038
+  type: 'test'
+  ...
+# Subtest: contrast chooses dark/light or a backing for mixed scene
+ok 29 - contrast chooses dark/light or a backing for mixed scene
+  ---
+  duration_ms: 0.23337
+  type: 'test'
+  ...
+# Subtest: edge options clamp and validate
+ok 30 - edge options clamp and validate
+  ---
+  duration_ms: 1.150979
+  type: 'test'
+  ...
+# Subtest: scroll activation clamps and disabled style returns zero
+ok 31 - scroll activation clamps and disabled style returns zero
+  ---
+  duration_ms: 0.196575
+  type: 'test'
+  ...
+# Subtest: soft bands increase blur toward edge, hard constant
+ok 32 - soft bands increase blur toward edge, hard constant
+  ---
+  duration_ms: 0.254973
+  type: 'test'
+  ...
+# Subtest: spectral token validation and fallback off
+ok 33 - spectral token validation and fallback off
+  ---
+  duration_ms: 0.921975
+  type: 'test'
+  ...
+# Subtest: disabled spectral mode preserves original channel exactly
+ok 34 - disabled spectral mode preserves original channel exactly
+  ---
+  duration_ms: 0.481854
+  type: 'test'
+  ...
+# Subtest: only edges colored, center remains unchanged
+ok 35 - only edges colored, center remains unchanged
+  ---
+  duration_ms: 0.35943
+  type: 'test'
+  ...
+# Subtest: direction changes spectral strength and hue; film thickness changes hue
+ok 36 - direction changes spectral strength and hue; film thickness changes hue
+  ---
+  duration_ms: 0.694373
+  type: 'test'
+  ...
+# Subtest: bounded output across light angles and normals
+ok 37 - bounded output across light angles and normals
+  ---
+  duration_ms: 4.401052
+  type: 'test'
+  ...
+# Subtest: morph field recomputes spectral edge as shapes merge
+ok 38 - morph field recomputes spectral edge as shapes merge
+  ---
+  duration_ms: 0.275263
+  type: 'test'
+  ...
+# Subtest: 24 unique templates and each recipe validates against its real renderer
+ok 39 - 24 unique templates and each recipe validates against its real renderer
+  ---
+  duration_ms: 10.000014
+  type: 'test'
+  ...
+# Subtest: recipes are immutable and returned clones independent
+ok 40 - recipes are immutable and returned clones independent
+  ---
+  duration_ms: 1.794916
+  type: 'test'
+  ...
+# Subtest: every procedural preset produces actual colored varied pixels
+ok 41 - every procedural preset produces actual colored varied pixels
+  ---
+  duration_ms: 133.876198
+  type: 'test'
+  ...
+# Subtest: gradient changes with phase and grain deterministic
+ok 42 - gradient changes with phase and grain deterministic
+  ---
+  duration_ms: 12.456013
+  type: 'test'
+  ...
+# Subtest: volume color, depth and light direction affect pixels, alpha follows capsule
+ok 43 - volume color, depth and light direction affect pixels, alpha follows capsule
+  ---
+  duration_ms: 19.582551
+  type: 'test'
+  ...
+# Subtest: invalid inputs and oversize frames rejected
+ok 44 - invalid inputs and oversize frames rejected
+  ---
+  duration_ms: 0.294602
+  type: 'test'
+  ...
+# Subtest: presets and validation
+ok 45 - presets and validation
+  ---
+  duration_ms: 1.705443
+  type: 'test'
+  ...
+# Subtest: source covers only valid target
+ok 46 - source covers only valid target
+  ---
+  duration_ms: 0.284127
+  type: 'test'
+  ...
+1..46
+# tests 46
+# suites 0
+# pass 46
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 392.153879

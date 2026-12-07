@@ -1,0 +1,23 @@
+# Platform engineering
+
+## Capability tiers
+A: native Liquid Glass API where supported. B: real backdrop sampling plus custom optical shader. C: real backdrop blur/tint with static edge lighting (glass-inspired, not refractive). D: opaque accessible fallback. Select per surface and device, not marketing label. Do not silently mislabel C/D as full optical rendering.
+
+## Apple native
+Prefer system bars, toolbars, controls and supported SwiftUI glassEffect / GlassEffectContainer on iOS 26+ and corresponding supported SDKs. Verify availability and exact signatures in installed SDK. Use native grouping and interactive effects when appropriate; avoid adding duplicate blur/shadow around native glass. Use native transitions/matched glass identity only when meaningful. For older OS use native materials or opaque fallback. Respect system accessibility and appearance. Do not replace native glass with custom shader unless a requirement justifies it.
+
+## Android / Jetpack Compose
+- API 33+: RuntimeShader (AGSL) can implement displacement and optical shading using a supplied image/shader input. RenderEffect can attach effects to a RenderNode/layer. Neither automatically captures arbitrary content behind a composable.
+- API 31–32: RenderEffect blur can support tier C if a valid backdrop source is available. Applying Modifier.blur to glass children is not backdrop blur.
+- API 29–30: use an existing verified compatible backdrop renderer if available, or controlled scene duplication/static tint/opaque fallback. Do not invoke newer APIs without version guards.
+- Build a backdrop provider at the common scene ancestor. Record or render the eligible content into a separate reusable layer/texture using supported Compose/Android APIs or a vetted library; draw glass from that source with correct root-to-local coordinate transforms. Verify library license, compatibility, maintenance and capture semantics. Do not invent a Compose modifier that magically samples the screen.
+- Avoid per-frame Bitmap allocation, synchronous GPU readback and capturing entire UI per control. Cache shader objects, update uniforms and reuse layers. Handle density, insets, clipping, lifecycle and recomposition. Render text/icons separately.
+- Cross-window overlay (quick capture bubble): SYSTEM_ALERT_WINDOW permission and TYPE_APPLICATION_OVERLAY do not grant access to other apps' pixels. On Android 12+ supported window blur may be available depending on device, window type and system settings; verify eligibility and runtime enablement. It does not supply arbitrary refractive sampling. Never use screen recording, accessibility scraping or MediaProjection merely to fake glass. Default to opaque/tinted overlay with contour highlights; use actual optical rendering only inside owned content. Keep overlay dismissible, avoid intercepting unrelated touches, preserve system restrictions and permission-denial flow. Do not imply Apple system-level compositor access.
+
+## Web
+- Tier C: backdrop-filter: blur(...) saturate(...) on supported browsers, translucent background, shape mask, pseudo-element highlight, separate foreground. Check stacking contexts, backdrop roots, overflow and browser compatibility. Use @supports and opaque fallback. Avoid filter: blur on the component itself.
+- Tier B: WebGL/WebGPU or Canvas-based renderer only for a scene you can actually render/sample (e.g. owned canvas texture). DOM content is not generally available as a live GPU texture. SVG displacement filters and backdrop-filter URL combinations vary by browser; do not promise universal support. Do not continuously screenshot DOM or bypass cross-origin constraints. Use progressive enhancement, not mandatory expensive rendering.
+- Honor prefers-reduced-motion, forced-colors, and reduced-transparency media query where supported. Keep DOM semantics and keyboard focus outside canvas. Use CSS custom properties from existing tokens.
+
+## Performance strategy
+Target frame budget 16.7 ms at 60 Hz, 8.3 ms at 120 Hz; these are budgets, not guarantees. Measure frame timing on target devices during scroll, drag, keyboard and transitions. Reuse backdrop per scene, restrict sampled area, cache static passes, avoid nested live blur and unnecessary invalidation. Lower blur resolution, update frequency or displacement complexity when profiling indicates pressure; preserve input responsiveness. Degrade B -> C -> D if necessary. Pause work when hidden. Verify thermal/battery behavior for persistent overlays. Test fallback with effects disabled, unsupported APIs and low-power conditions. No fixed FPS claims without measurements.

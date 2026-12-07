@@ -1,0 +1,22 @@
+{
+  "id": "glacier-cyan",
+  "name": "Glacier Cyan",
+  "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+  "use": "Aksen lembut",
+  "family": "volume",
+  "volume": {
+    "color": "#8cd5fc",
+    "depth": 0.48,
+    "scatter": 0.32,
+    "highlight": 0.62,
+    "bloom": 0.22,
+    "angle": -125,
+    "radius": 0.5,
+    "grain": 0.012
+  },
+  "motion": {
+    "preset": "press",
+    "duration": 320,
+    "bounce": 0.09
+  }
+}

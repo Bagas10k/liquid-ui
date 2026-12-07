@@ -1,0 +1,21 @@
+{
+  "id": "emerald-tint",
+  "name": "Emerald Tint",
+  "description": "Hijau transparan, pantulan lembut.",
+  "use": "Status atau tindakan positif",
+  "family": "glass",
+  "variant": "clear",
+  "tokens": {
+    "iridescence": 0.12
+  },
+  "style": "tinted",
+  "material": {
+    "color": "#258e79",
+    "opacity": 0.55
+  },
+  "motion": {
+    "preset": "expand",
+    "duration": 460,
+    "bounce": 0.12
+  }
+}

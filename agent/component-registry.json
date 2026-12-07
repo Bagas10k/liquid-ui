@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "release": "0.5.0",
+  "components": [
+    {
+      "id": "button",
+      "features": [
+        "native button",
+        "variant",
+        "disabled",
+        "focus-visible"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "card",
+      "features": [
+        "semantic section/article",
+        "surface",
+        "density"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "input",
+      "features": [
+        "native input",
+        "label",
+        "required",
+        "invalid"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "select",
+      "features": [
+        "native select",
+        "keyboard",
+        "label"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "checkbox",
+      "features": [
+        "native checkbox",
+        "label",
+        "indeterminate via DOM"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "switch",
+      "features": [
+        "native checkbox role=switch"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "radio",
+      "features": [
+        "native radio group"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "range",
+      "features": [
+        "native input range"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "date",
+      "features": [
+        "native date input"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "time",
+      "features": [
+        "native time input"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "textarea",
+      "features": [
+        "native textarea"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "dialog",
+      "features": [
+        "native dialog",
+        "showModal",
+        "Escape"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "dropdown",
+      "features": [
+        "native details/summary",
+        "action buttons; simple disclosure only"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "table",
+      "features": [
+        "native table",
+        "local sorting",
+        "filter",
+        "pagination",
+        "selection"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "icon",
+      "features": [
+        "SVG paths",
+        "decorative or labelled"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "badge",
+      "features": [
+        "inline status text"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "progress",
+      "features": [
+        "native progress"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "alert",
+      "features": [
+        "semantic message"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "divider",
+      "features": [
+        "hr"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    },
+    {
+      "id": "typography",
+      "features": [
+        "heading",
+        "body",
+        "caption"
+      ],
+      "status": "starter",
+      "styles": "src/liquid.css",
+      "behavior": "native HTML except table and icon"
+    }
+  ],
+  "motion": "docs/motion-registry.json",
+  "legacy": "legacy/kit/README.md",
+  "visualScopes": [
+    "global",
+    "component:<type>",
+    "id:<id>"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "polar-bloom",
+  "name": "Polar Bloom",
+  "description": "Pendar warna dingin dari dua sumber cahaya.",
+  "use": "Hero, ambient background",
+  "family": "gradient",
+  "gradient": {
+    "kind": "mesh",
+    "colors": [
+      "#0c1a37",
+      "#325de8",
+      "#49d6d4",
+      "#b5a9f9"
+    ],
+    "spread": 0.44,
+    "warp": 0.4,
+    "angle": -35,
+    "grain": 0.015,
+    "seed": 27,
+    "phase": 0
+  },
+  "motion": {
+    "preset": "none",
+    "duration": 0,
+    "bounce": 0
+  }
+}

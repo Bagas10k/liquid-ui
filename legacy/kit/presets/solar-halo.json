@@ -1,0 +1,27 @@
+{
+  "id": "solar-halo",
+  "name": "Solar Halo",
+  "description": "Cincin cahaya hangat dengan inti gelap.",
+  "use": "AI indicator, splash",
+  "family": "gradient",
+  "gradient": {
+    "kind": "halo",
+    "colors": [
+      "#090a17",
+      "#ed4f37",
+      "#ffb453",
+      "#ffdacf"
+    ],
+    "spread": 0.14,
+    "warp": 0.2,
+    "angle": -35,
+    "grain": 0.015,
+    "seed": 27,
+    "phase": 0
+  },
+  "motion": {
+    "preset": "none",
+    "duration": 0,
+    "bounce": 0
+  }
+}

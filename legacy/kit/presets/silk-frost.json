@@ -1,0 +1,20 @@
+{
+  "id": "silk-frost",
+  "name": "Silk Frost",
+  "description": "Gaussian blur halus, kontras lebih tenang.",
+  "use": "Dialog, panel",
+  "family": "glass",
+  "variant": "regular",
+  "tokens": {
+    "blur": 22,
+    "tint": 0.3,
+    "edgeClarity": 0.08,
+    "iridescence": 0.06,
+    "filmRoughness": 45
+  },
+  "motion": {
+    "preset": "expand",
+    "duration": 460,
+    "bounce": 0.12
+  }
+}

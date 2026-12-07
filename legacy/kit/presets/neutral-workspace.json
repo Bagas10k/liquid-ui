@@ -1,0 +1,27 @@
+{
+  "id": "neutral-workspace",
+  "name": "Neutral Workspace",
+  "description": "Gradasi hampir netral untuk UI padat.",
+  "use": "ERP, dashboard, panel",
+  "family": "gradient",
+  "gradient": {
+    "kind": "atmosphere",
+    "colors": [
+      "#f5f7f9",
+      "#cbd8df",
+      "#e3ebef",
+      "#e9e4de"
+    ],
+    "spread": 0.55,
+    "warp": 0,
+    "angle": -35,
+    "grain": 0.006,
+    "seed": 27,
+    "phase": 0
+  },
+  "motion": {
+    "preset": "none",
+    "duration": 0,
+    "bounce": 0
+  }
+}

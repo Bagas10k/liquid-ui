@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {resolveTokens,covers,presets} from '../src/tokens.js';
+test('presets and validation',()=>{assert.equal(resolveTokens('clear').refraction,15);assert.equal(resolveTokens('regular',{tint:2}).tint,1);assert.equal(resolveTokens('regular',{radius:-1}).radius,0);assert.throws(()=>resolveTokens('x'));assert.throws(()=>resolveTokens('clear',{foo:1}));assert.throws(()=>resolveTokens('clear',{blur:NaN}));assert.equal(presets.regular.tint,.26);});
+test('source covers only valid target',()=>{const s={left:0,top:0,right:100,bottom:100,width:100,height:100};assert.equal(covers(s,{...s}),true);assert.equal(covers(s,{...s,left:-5}),false);assert.equal(covers(s,{...s,width:0}),false);});

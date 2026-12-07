@@ -1,0 +1,22 @@
+{
+  "id": "pearl-ice",
+  "name": "Pearl Ice",
+  "description": "Material berwarna dengan absorpsi dan cahaya internal virtual.",
+  "use": "Material terang dan lembut",
+  "family": "volume",
+  "volume": {
+    "color": "#cbe9fd",
+    "depth": 0.34,
+    "scatter": 0.32,
+    "highlight": 0.62,
+    "bloom": 0.22,
+    "angle": -125,
+    "radius": 0.5,
+    "grain": 0.012
+  },
+  "motion": {
+    "preset": "press",
+    "duration": 320,
+    "bounce": 0.09
+  }
+}

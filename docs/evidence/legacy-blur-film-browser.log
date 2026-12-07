@@ -1,0 +1,2 @@
+{"impulsePeak": 8, "monotonic": true, "cache": true, "zeroBlur": true, "edgeClamp": true}
+PASS: four live controls and JSON preset export; no JS errors

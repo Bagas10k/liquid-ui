@@ -1,0 +1,27 @@
+{
+  "id": "peach-mesh",
+  "name": "Peach Mesh",
+  "description": "Pertemuan titik warna peach, lavender dan biru.",
+  "use": "Hero, onboarding",
+  "family": "gradient",
+  "gradient": {
+    "kind": "mesh",
+    "colors": [
+      "#eed9d4",
+      "#ed8d91",
+      "#b3c7ed",
+      "#f7e7ce"
+    ],
+    "spread": 0.32,
+    "warp": 0.35,
+    "angle": -35,
+    "grain": 0.015,
+    "seed": 27,
+    "phase": 0
+  },
+  "motion": {
+    "preset": "none",
+    "duration": 0,
+    "bounce": 0
+  }
+}

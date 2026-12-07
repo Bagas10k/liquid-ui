@@ -1,0 +1,27 @@
+{
+  "id": "fluid-pop",
+  "name": "Fluid Pop",
+  "description": "Medan warna organik yang mengalir.",
+  "use": "Branding, creative tools",
+  "family": "gradient",
+  "gradient": {
+    "kind": "fluid",
+    "colors": [
+      "#222e75",
+      "#ed7769",
+      "#ebc65b",
+      "#755eea"
+    ],
+    "spread": 0.28,
+    "warp": 0.85,
+    "angle": -35,
+    "grain": 0.015,
+    "seed": 27,
+    "phase": 0
+  },
+  "motion": {
+    "preset": "none",
+    "duration": 0,
+    "bounce": 0
+  }
+}

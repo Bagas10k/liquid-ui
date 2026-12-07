@@ -1,0 +1,20 @@
+{
+  "id": "quiet-toolbar",
+  "name": "Quiet Toolbar",
+  "description": "Material regular, kilau minimal.",
+  "use": "Toolbar, navigasi",
+  "family": "glass",
+  "variant": "regular",
+  "tokens": {
+    "blur": 8,
+    "refraction": 8,
+    "tint": 0.28,
+    "highlight": 0.24,
+    "iridescence": 0.07
+  },
+  "motion": {
+    "preset": "expand",
+    "duration": 460,
+    "bounce": 0.12
+  }
+}

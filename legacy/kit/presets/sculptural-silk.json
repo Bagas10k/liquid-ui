@@ -1,0 +1,27 @@
+{
+  "id": "sculptural-silk",
+  "name": "Sculptural Silk",
+  "description": "Lipatan cahaya menyerupai permukaan tiga dimensi.",
+  "use": "Branding, hero",
+  "family": "gradient",
+  "gradient": {
+    "kind": "sculptural",
+    "colors": [
+      "#e6edf6",
+      "#7098c8",
+      "#182e6c",
+      "#faf5f0"
+    ],
+    "spread": 0.32,
+    "warp": 0.5,
+    "angle": -35,
+    "grain": 0.015,
+    "seed": 27,
+    "phase": 0
+  },
+  "motion": {
+    "preset": "none",
+    "duration": 0,
+    "bounce": 0
+  }
+}

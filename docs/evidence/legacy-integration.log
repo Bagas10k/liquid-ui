@@ -1,0 +1,19 @@
+{
+  "captures": 4,
+  "provider": "PASS",
+  "cleanup": "PASS",
+  "gpu": "UNAVAILABLE",
+  "backend": "canvas2d",
+  "drawMedianMs": 17.59999999962747,
+  "drawP95Ms": 32.10000000055879,
+  "metrics": {
+    "canvas2d": {
+      "budget": 6000,
+      "ema": 14.385949120334812,
+      "count": 43,
+      "slow": 1,
+      "fast": 0
+    }
+  },
+  "groupBackend": "canvas2d"
+}

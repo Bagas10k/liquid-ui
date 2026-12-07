@@ -1,0 +1,27 @@
+{
+  "id": "grain-editorial",
+  "name": "Grain Editorial",
+  "description": "Medan warna hangat dengan grain yang stabil.",
+  "use": "Poster, editorial",
+  "family": "gradient",
+  "gradient": {
+    "kind": "mesh",
+    "colors": [
+      "#181531",
+      "#bd3763",
+      "#ea934d",
+      "#6854c5"
+    ],
+    "spread": 0.28,
+    "warp": 0.35,
+    "angle": -35,
+    "grain": 0.07,
+    "seed": 27,
+    "phase": 0
+  },
+  "motion": {
+    "preset": "none",
+    "duration": 0,
+    "bounce": 0
+  }
+}
